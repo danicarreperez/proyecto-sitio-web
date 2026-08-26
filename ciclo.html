@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ciclo de Vida de los Sitios Web | WebTech</title>
+
+    <!-- Bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+
+</head>
+
+
+<body class="bg-light">
+
+
+    <!-- =========================
+         MENÚ
+    ========================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                🌐 WebTech
+            </a>
+
+
+            <button 
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="hosting.html">
+                            Hosting
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="dns.html">
+                            DNS
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="ciclo.html">
+                            Ciclo de vida
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="protocolos.html">
+                            Protocolos
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         PORTADA
+    ========================== -->
+
+    <header class="bg-success text-white py-5">
+
+        <div class="container text-center">
+
+            <div class="display-1 mb-3">
+                🔄
+            </div>
+
+            <h1 class="display-4 fw-bold">
+                Ciclo de Vida de los Sitios Web
+            </h1>
+
+            <p class="lead">
+                Etapas necesarias para planear, crear,
+                publicar y mantener un sitio web.
+            </p>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         INTRODUCCIÓN
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="card border-0 shadow rounded-4">
+
+                <div class="card-body p-5">
+
+                    <h2 class="text-success fw-bold mb-4">
+                        ¿Qué es el ciclo de vida de un sitio web?
+                    </h2>
+
+                    <p class="fs-5">
+
+                        El ciclo de vida de un sitio web es el conjunto
+                        de etapas que se siguen para planificar,
+                        diseñar, desarrollar, probar, publicar y
+                        mantener una página web.
+
+                    </p>
+
+                    <p class="fs-5">
+
+                        Seguir estas etapas permite organizar mejor
+                        el proyecto, detectar errores y lograr que
+                        el sitio cumpla con las necesidades de los
+                        usuarios.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         DIAGRAMA GENERAL
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-success fw-bold mb-5">
+                📊 Diagrama del ciclo de vida
+            </h2>
+
+
+            <div class="row g-3 justify-content-center text-center">
+
+
+                <!-- ETAPA 1 -->
+
+                <div class="col-md-2">
+
+                    <div class="card h-100 border-success shadow-sm">
+
+                        <div class="card-body">
+
+                            <div class="display-5">
+                                📝
+                            </div>
+
+                            <h5 class="mt-3">
+                                1. Planificación
+                            </h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-1 d-flex align-items-center justify-content-center">
+
+                    <span class="fs-2 text-success">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- ETAPA 2 -->
+
+                <div class="col-md-2">
+
+                    <div class="card h-100 border-success shadow-sm">
+
+                        <div class="card-body">
+
+                            <div class="display-5">
+                                🔎
+                            </div>
+
+                            <h5 class="mt-3">
+                                2. Análisis
+                            </h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-1 d-flex align-items-center justify-content-center">
+
+                    <span class="fs-2 text-success">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- ETAPA 3 -->
+
+                <div class="col-md-2">
+
+                    <div class="card h-100 border-success shadow-sm">
+
+                        <div class="card-body">
+
+                            <div class="display-5">
+                                🎨
+                            </div>
+
+                            <h5 class="mt-3">
+                                3. Diseño
+                            </h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="text-center my-4">
+
+                <span class="display-5 text-success">
+                    ↓
+                </span>
+
+            </div>
+
+
+            <div class="row g-3 justify-content-center text-center">
+
+
+                <!-- ETAPA 6 -->
+
+                <div class="col-md-2">
+
+                    <div class="card h-100 border-success shadow-sm">
+
+                        <div class="card-body">
+
+                            <div class="display-5">
+                                🛠️
+                            </div>
+
+                            <h5 class="mt-3">
+                                6. Mantenimiento
+                            </h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-1 d-flex align-items-center justify-content-center">
+
+                    <span class="fs-2 text-success">
+                        ←
+                    </span>
+
+                </div>
+
+
+                <!-- ETAPA 5 -->
+
+                <div class="col-md-2">
+
+                    <div class="card h-100 border-success shadow-sm">
+
+                        <div class="card-body">
+
+                            <div class="display-5">
+                                🚀
+                            </div>
+
+                            <h5 class="mt-3">
+                                5. Publicación
+                            </h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-1 d-flex align-items-center justify-content-center">
+
+                    <span class="fs-2 text-success">
+                        ←
+                    </span>
+
+                </div>
+
+
+                <!-- ETAPA 4 -->
+
+                <div class="col-md-2">
+
+                    <div class="card h-100 border-success shadow-sm">
+
+                        <div class="card-body">
+
+                            <div class="display-5">
+                                🧪
+                            </div>
+
+                            <h5 class="mt-3">
+                                4. Desarrollo y pruebas
+                            </h5>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <div class="text-center mt-4">
+
+                <div class="alert alert-success rounded-4">
+
+                    <strong>
+                        🔄 El proceso es continuo:
+                    </strong>
+
+                    después del mantenimiento pueden realizarse
+                    nuevos análisis, diseños, actualizaciones y
+                    mejoras.
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         ETAPAS
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center text-success fw-bold mb-5">
+                📚 Etapas del ciclo de vida
+            </h2>
+
+
+            <div class="row g-4">
+
+
+                <!-- PLANIFICACIÓN -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge text-bg-success mb-3">
+                                ETAPA 1
+                            </span>
+
+                            <h3>
+                                📝 Planificación
+                            </h3>
+
+                            <p>
+                                En esta etapa se define el propósito
+                                del sitio web, los objetivos, el
+                                público al que estará dirigido y
+                                los recursos necesarios.
+                            </p>
+
+                            <strong>
+                                Características:
+                            </strong>
+
+                            <ul class="mt-2">
+
+                                <li>
+                                    Definición de objetivos.
+                                </li>
+
+                                <li>
+                                    Identificación del público.
+                                </li>
+
+                                <li>
+                                    Organización de recursos.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- ANÁLISIS -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge text-bg-success mb-3">
+                                ETAPA 2
+                            </span>
+
+                            <h3>
+                                🔎 Análisis
+                            </h3>
+
+                            <p>
+                                Se identifican las necesidades
+                                del proyecto y las funciones que
+                                deberá tener el sitio web.
+                            </p>
+
+                            <strong>
+                                Características:
+                            </strong>
+
+                            <ul class="mt-2">
+
+                                <li>
+                                    Análisis de usuarios.
+                                </li>
+
+                                <li>
+                                    Definición de contenidos.
+                                </li>
+
+                                <li>
+                                    Identificación de funciones.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DISEÑO -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge text-bg-success mb-3">
+                                ETAPA 3
+                            </span>
+
+                            <h3>
+                                🎨 Diseño
+                            </h3>
+
+                            <p>
+                                Se define la apariencia visual,
+                                estructura y experiencia de usuario
+                                del sitio.
+                            </p>
+
+                            <strong>
+                                Características:
+                            </strong>
+
+                            <ul class="mt-2">
+
+                                <li>
+                                    Diseño de interfaces.
+                                </li>
+
+                                <li>
+                                    Selección de colores y tipografías.
+                                </li>
+
+                                <li>
+                                    Organización de contenidos.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DESARROLLO -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge text-bg-success mb-3">
+                                ETAPA 4
+                            </span>
+
+                            <h3>
+                                🛠️ Desarrollo y pruebas
+                            </h3>
+
+                            <p>
+                                Se programa el sitio web y se
+                                comprueba que sus diferentes
+                                elementos funcionen correctamente.
+                            </p>
+
+                            <strong>
+                                Características:
+                            </strong>
+
+                            <ul class="mt-2">
+
+                                <li>
+                                    Programación HTML, CSS y JavaScript.
+                                </li>
+
+                                <li>
+                                    Integración de recursos.
+                                </li>
+
+                                <li>
+                                    Pruebas y corrección de errores.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PUBLICACIÓN -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge text-bg-success mb-3">
+                                ETAPA 5
+                            </span>
+
+                            <h3>
+                                🚀 Publicación
+                            </h3>
+
+                            <p>
+                                El sitio se coloca en un servidor
+                                para que pueda ser consultado
+                                públicamente mediante Internet.
+                            </p>
+
+                            <strong>
+                                Características:
+                            </strong>
+
+                            <ul class="mt-2">
+
+                                <li>
+                                    Selección de hosting.
+                                </li>
+
+                                <li>
+                                    Configuración del dominio.
+                                </li>
+
+                                <li>
+                                    Publicación de archivos.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- MANTENIMIENTO -->
+
+                <div class="col-md-6">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <span class="badge text-bg-success mb-3">
+                                ETAPA 6
+                            </span>
+
+                            <h3>
+                                🛠️ Mantenimiento
+                            </h3>
+
+                            <p>
+                                Se realizan actualizaciones,
+                                mejoras y correcciones para
+                                mantener el sitio funcionando.
+                            </p>
+
+                            <strong>
+                                Características:
+                            </strong>
+
+                            <ul class="mt-2">
+
+                                <li>
+                                    Actualización de contenidos.
+                                </li>
+
+                                <li>
+                                    Corrección de errores.
+                                </li>
+
+                                <li>
+                                    Mejoras de seguridad y rendimiento.
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CARACTERÍSTICAS PRINCIPALES
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-success fw-bold mb-5">
+                ⭐ Características principales del ciclo
+            </h2>
+
+
+            <div class="row g-4">
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-light rounded-4 text-center h-100">
+
+                        <div class="display-5">
+                            📋
+                        </div>
+
+                        <h4 class="mt-3">
+                            Organización
+                        </h4>
+
+                        <p>
+                            Permite ordenar las actividades
+                            necesarias para desarrollar el sitio.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-light rounded-4 text-center h-100">
+
+                        <div class="display-5">
+                            🎯
+                        </div>
+
+                        <h4 class="mt-3">
+                            Objetivos
+                        </h4>
+
+                        <p>
+                            Ayuda a mantener el proyecto
+                            enfocado en las necesidades de
+                            los usuarios.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-light rounded-4 text-center h-100">
+
+                        <div class="display-5">
+                            🧪
+                        </div>
+
+                        <h4 class="mt-3">
+                            Calidad
+                        </h4>
+
+                        <p>
+                            Las pruebas permiten detectar
+                            y corregir errores antes y después
+                            de la publicación.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-light rounded-4 text-center h-100">
+
+                        <div class="display-5">
+                            🔄
+                        </div>
+
+                        <h4 class="mt-3">
+                            Mejora continua
+                        </h4>
+
+                        <p>
+                            El sitio puede actualizarse y
+                            mejorarse constantemente.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         IMPORTANCIA
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="alert alert-success rounded-4 p-4">
+
+                <h3>
+                    💡 ¿Por qué es importante?
+                </h3>
+
+                <p class="mb-0">
+
+                    Seguir un ciclo de vida permite desarrollar
+                    sitios web de manera ordenada, reducir errores,
+                    mejorar la experiencia del usuario y facilitar
+                    las actualizaciones y el mantenimiento del sitio.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONCLUSIÓN
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="card border-success shadow rounded-4">
+
+                <div class="card-body p-5">
+
+                    <h2 class="text-success fw-bold">
+                        Conclusión
+                    </h2>
+
+                    <p class="fs-5 mb-0">
+
+                        El ciclo de vida de un sitio web permite
+                        organizar todo el proceso de creación,
+                        desde la planificación hasta el
+                        mantenimiento. Cada etapa es importante
+                        para conseguir un sitio funcional,
+                        atractivo y adecuado para sus usuarios.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="bg-dark text-white text-center py-4">
+
+        <h4>
+            🌐 WebTech
+        </h4>
+
+        <p class="mb-0">
+            Proyecto de investigación sobre tecnologías web
+        </p>
+
+    </footer>
+
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

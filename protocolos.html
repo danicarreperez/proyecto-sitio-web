@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Protocolos de Comunicación | WebTech</title>
+
+    <!-- Bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+
+</head>
+
+
+<body class="bg-light">
+
+
+    <!-- =========================
+         MENÚ
+    ========================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                🌐 WebTech
+            </a>
+
+
+            <button 
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="hosting.html">
+                            Hosting
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="dns.html">
+                            DNS
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="ciclo.html">
+                            Ciclo de vida
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="protocolos.html">
+                            Protocolos
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         PORTADA
+    ========================== -->
+
+    <header class="bg-warning text-dark py-5">
+
+        <div class="container text-center">
+
+            <div class="display-1 mb-3">
+                🔐
+            </div>
+
+            <h1 class="display-4 fw-bold">
+                Protocolos de Comunicación
+            </h1>
+
+            <p class="lead">
+                Las reglas que permiten la comunicación
+                entre dispositivos a través de Internet.
+            </p>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         ¿QUÉ SON?
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="card border-0 shadow rounded-4">
+
+                <div class="card-body p-5">
+
+                    <h2 class="text-warning fw-bold mb-4">
+                        ¿Qué son los protocolos de comunicación?
+                    </h2>
+
+                    <p class="fs-5">
+
+                        Los protocolos de comunicación son un conjunto
+                        de reglas y procedimientos que permiten que
+                        diferentes dispositivos puedan intercambiar
+                        información dentro de una red.
+
+                    </p>
+
+                    <p class="fs-5">
+
+                        En Internet existen diferentes protocolos y
+                        cada uno cumple una función específica. Algunos
+                        permiten acceder a páginas web, transferir
+                        archivos, enviar correos electrónicos o
+                        establecer conexiones entre dispositivos.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         DIAGRAMA
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-warning fw-bold mb-5">
+                📊 ¿Cómo funcionan?
+            </h2>
+
+
+            <div class="row align-items-center g-4 text-center">
+
+
+                <!-- DISPOSITIVO 1 -->
+
+                <div class="col-md-3">
+
+                    <div class="card h-100 border-warning shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-3">
+                                💻
+                            </div>
+
+                            <h4 class="mt-3">
+                                Dispositivo
+                            </h4>
+
+                            <p>
+                                Envía o solicita información.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FLECHA -->
+
+                <div class="col-md-1">
+
+                    <span class="display-4 text-warning">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- PROTOCOLO -->
+
+                <div class="col-md-3">
+
+                    <div class="card h-100 border-warning shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-3">
+                                📡
+                            </div>
+
+                            <h4 class="mt-3">
+                                Protocolo
+                            </h4>
+
+                            <p>
+                                Establece las reglas para
+                                intercambiar la información.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FLECHA -->
+
+                <div class="col-md-1">
+
+                    <span class="display-4 text-warning">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- DESTINO -->
+
+                <div class="col-md-3">
+
+                    <div class="card h-100 border-warning shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-3">
+                                🖥️
+                            </div>
+
+                            <h4 class="mt-3">
+                                Servidor
+                            </h4>
+
+                            <p>
+                                Recibe y procesa la información.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         PRINCIPALES PROTOCOLOS
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center text-warning fw-bold mb-5">
+                📚 Principales protocolos
+            </h2>
+
+
+            <div class="row g-4">
+
+
+                <!-- HTTP -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100 border-0 shadow">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-4">
+                                🌐
+                            </div>
+
+                            <h3 class="h4 mt-3">
+                                HTTP
+                            </h3>
+
+                            <span class="badge text-bg-primary mb-3">
+                                Navegación web
+                            </span>
+
+                            <p>
+
+                                HTTP permite la comunicación entre
+                                los navegadores y los servidores web
+                                para solicitar y recibir recursos.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- HTTPS -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100 border-0 shadow">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-4">
+                                🔒
+                            </div>
+
+                            <h3 class="h4 mt-3">
+                                HTTPS
+                            </h3>
+
+                            <span class="badge text-bg-success mb-3">
+                                Seguridad
+                            </span>
+
+                            <p>
+
+                                Es una versión segura de HTTP que
+                                utiliza cifrado para proteger la
+                                comunicación entre el navegador
+                                y el servidor.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- FTP -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100 border-0 shadow">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-4">
+                                📁
+                            </div>
+
+                            <h3 class="h4 mt-3">
+                                FTP
+                            </h3>
+
+                            <span class="badge text-bg-secondary mb-3">
+                                Archivos
+                            </span>
+
+                            <p>
+
+                                FTP se utiliza para transferir
+                                archivos entre dispositivos
+                                conectados a una red.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TCP/IP -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100 border-0 shadow">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-4">
+                                🔗
+                            </div>
+
+                            <h3 class="h4 mt-3">
+                                TCP/IP
+                            </h3>
+
+                            <span class="badge text-bg-danger mb-3">
+                                Internet
+                            </span>
+
+                            <p>
+
+                                TCP/IP es un conjunto de protocolos
+                                fundamentales para la comunicación
+                                y transmisión de datos en Internet.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SMTP -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100 border-0 shadow">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-4">
+                                ✉️
+                            </div>
+
+                            <h3 class="h4 mt-3">
+                                SMTP
+                            </h3>
+
+                            <span class="badge text-bg-warning mb-3">
+                                Correo electrónico
+                            </span>
+
+                            <p>
+
+                                SMTP es utilizado principalmente
+                                para el envío de mensajes de correo
+                                electrónico entre servidores.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DNS -->
+
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="card h-100 border-0 shadow">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-4">
+                                🔎
+                            </div>
+
+                            <h3 class="h4 mt-3">
+                                DNS
+                            </h3>
+
+                            <span class="badge text-bg-info mb-3">
+                                Dominios
+                            </span>
+
+                            <p>
+
+                                DNS permite relacionar nombres
+                                de dominio con las direcciones IP
+                                correspondientes.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         TABLA COMPARATIVA
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-warning fw-bold mb-4">
+                📋 Comparación de protocolos
+            </h2>
+
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-hover
+                              text-center align-middle
+                              bg-white shadow-sm">
+
+                    <thead class="table-warning">
+
+                        <tr>
+
+                            <th>
+                                Protocolo
+                            </th>
+
+                            <th>
+                                Función
+                            </th>
+
+                            <th>
+                                Uso principal
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                <strong>HTTP</strong>
+                            </td>
+
+                            <td>
+                                Comunicación web
+                            </td>
+
+                            <td>
+                                Páginas y recursos web
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>HTTPS</strong>
+                            </td>
+
+                            <td>
+                                Comunicación web segura
+                            </td>
+
+                            <td>
+                                Sitios web protegidos
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>FTP</strong>
+                            </td>
+
+                            <td>
+                                Transferencia de archivos
+                            </td>
+
+                            <td>
+                                Subir y descargar archivos
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>TCP/IP</strong>
+                            </td>
+
+                            <td>
+                                Comunicación y transporte
+                                de datos
+                            </td>
+
+                            <td>
+                                Redes e Internet
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>SMTP</strong>
+                            </td>
+
+                            <td>
+                                Envío de correo electrónico
+                            </td>
+
+                            <td>
+                                Mensajes de correo
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>DNS</strong>
+                            </td>
+
+                            <td>
+                                Resolución de nombres
+                            </td>
+
+                            <td>
+                                Dominios y direcciones IP
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CARACTERÍSTICAS
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center text-warning fw-bold mb-5">
+                ⭐ Características principales
+            </h2>
+
+
+            <div class="row g-4">
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-white rounded-4 shadow-sm
+                                text-center h-100">
+
+                        <div class="display-5">
+                            📏
+                        </div>
+
+                        <h4 class="mt-3">
+                            Reglas
+                        </h4>
+
+                        <p>
+                            Establecen reglas para que los
+                            dispositivos puedan comunicarse.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-white rounded-4 shadow-sm
+                                text-center h-100">
+
+                        <div class="display-5">
+                            🔄
+                        </div>
+
+                        <h4 class="mt-3">
+                            Intercambio
+                        </h4>
+
+                        <p>
+                            Permiten enviar y recibir información
+                            entre diferentes dispositivos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-white rounded-4 shadow-sm
+                                text-center h-100">
+
+                        <div class="display-5">
+                            🔐
+                        </div>
+
+                        <h4 class="mt-3">
+                            Seguridad
+                        </h4>
+
+                        <p>
+                            Algunos protocolos incluyen mecanismos
+                            para proteger la información.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-3">
+
+                    <div class="p-4 bg-white rounded-4 shadow-sm
+                                text-center h-100">
+
+                        <div class="display-5">
+                            🌐
+                        </div>
+
+                        <h4 class="mt-3">
+                            Compatibilidad
+                        </h4>
+
+                        <p>
+                            Permiten que diferentes sistemas y
+                            dispositivos puedan comunicarse.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         PROTOCOLOS Y CAPAS
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-warning fw-bold mb-5">
+                🧩 Relación entre protocolos
+            </h2>
+
+
+            <div class="row justify-content-center">
+
+
+                <div class="col-md-8">
+
+
+                    <div class="list-group shadow">
+
+
+                        <div class="list-group-item p-4">
+
+                            <h4>
+                                🌐 Aplicaciones
+                            </h4>
+
+                            <p class="mb-0">
+                                HTTP, HTTPS, FTP, SMTP y DNS
+                                proporcionan servicios específicos
+                                para las aplicaciones.
+                            </p>
+
+                        </div>
+
+
+                        <div class="list-group-item p-4">
+
+                            <h4>
+                                🚚 Transporte
+                            </h4>
+
+                            <p class="mb-0">
+                                TCP ayuda a transportar los datos
+                                de manera organizada entre los
+                                dispositivos.
+                            </p>
+
+                        </div>
+
+
+                        <div class="list-group-item p-4">
+
+                            <h4>
+                                📡 Internet
+                            </h4>
+
+                            <p class="mb-0">
+                                IP permite identificar dispositivos
+                                y dirigir los paquetes hacia su destino.
+                            </p>
+
+                        </div>
+
+
+                        <div class="list-group-item p-4">
+
+                            <h4>
+                                🔗 Acceso a la red
+                            </h4>
+
+                            <p class="mb-0">
+                                Se utilizan tecnologías y protocolos
+                                que permiten enviar los datos a través
+                                de la red física o inalámbrica.
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         IMPORTANCIA
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="alert alert-warning rounded-4 p-4">
+
+                <h3>
+                    💡 ¿Por qué son importantes?
+                </h3>
+
+                <p class="mb-0">
+
+                    Los protocolos son fundamentales porque permiten
+                    que dispositivos y sistemas diferentes puedan
+                    comunicarse utilizando reglas comunes. Sin ellos,
+                    el intercambio de información a través de Internet
+                    no podría realizarse de manera organizada.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONCLUSIÓN
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="card border-warning shadow rounded-4">
+
+                <div class="card-body p-5">
+
+                    <h2 class="text-warning fw-bold">
+                        Conclusión
+                    </h2>
+
+                    <p class="fs-5 mb-0">
+
+                        Los protocolos de comunicación son una parte
+                        esencial del funcionamiento de Internet.
+                        Cada protocolo tiene una función específica
+                        y, al trabajar en conjunto, permiten que los
+                        dispositivos puedan intercambiar información
+                        de forma organizada y eficiente.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="bg-dark text-white text-center py-4">
+
+        <h4>
+            🌐 WebTech
+        </h4>
+
+        <p class="mb-0">
+            Proyecto de investigación sobre tecnologías web
+        </p>
+
+    </footer>
+
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

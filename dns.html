@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DNS | WebTech</title>
+
+    <!-- Bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+
+</head>
+
+
+<body class="bg-light">
+
+
+    <!-- =========================
+         MENÚ
+    ========================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                🌐 WebTech
+            </a>
+
+
+            <button 
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="hosting.html">
+                            Hosting
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="dns.html">
+                            DNS
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="ciclo.html">
+                            Ciclo de vida
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="protocolos.html">
+                            Protocolos
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         PORTADA
+    ========================== -->
+
+    <header class="bg-info text-dark py-5">
+
+        <div class="container text-center">
+
+            <div class="display-1 mb-3">
+                🌐
+            </div>
+
+            <h1 class="display-4 fw-bold">
+                Sistema DNS
+            </h1>
+
+            <p class="lead">
+                El sistema que permite encontrar los sitios web
+                mediante nombres de dominio.
+            </p>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         ¿QUÉ ES DNS?
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="card border-0 shadow rounded-4">
+
+                <div class="card-body p-5">
+
+                    <h2 class="text-info fw-bold mb-4">
+                        ¿Qué es el DNS?
+                    </h2>
+
+                    <p class="fs-5">
+
+                        DNS significa <strong>Domain Name System</strong>,
+                        o Sistema de Nombres de Dominio. Es un sistema
+                        que permite relacionar los nombres de dominio
+                        que utilizamos al navegar por Internet con
+                        las direcciones IP de los servidores donde
+                        se encuentran los sitios web.
+
+                    </p>
+
+                    <p class="fs-5">
+
+                        Gracias al DNS, los usuarios pueden utilizar
+                        nombres fáciles de recordar, como
+                        <strong>www.ejemplo.com</strong>, en lugar de
+                        tener que memorizar una dirección IP numérica.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         EJEMPLO
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-info fw-bold mb-5">
+                🔎 ¿Qué hace el DNS?
+            </h2>
+
+
+            <div class="row align-items-center g-4">
+
+
+                <!-- NOMBRE -->
+
+                <div class="col-md-4">
+
+                    <div class="card h-100 border-0 shadow text-center">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-2">
+                                🌐
+                            </div>
+
+                            <h3 class="mt-3">
+                                Nombre de dominio
+                            </h3>
+
+                            <p class="fs-5">
+                                www.ejemplo.com
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FLECHA -->
+
+                <div class="col-md-4 text-center">
+
+                    <div class="display-3 text-info">
+                        ⬇️
+                    </div>
+
+                    <p class="fw-bold">
+                        DNS busca la dirección IP
+                    </p>
+
+                    <div class="display-3 text-info">
+                        ⬇️
+                    </div>
+
+                </div>
+
+
+                <!-- IP -->
+
+                <div class="col-md-4">
+
+                    <div class="card h-100 border-0 shadow text-center">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-2">
+                                🖥️
+                            </div>
+
+                            <h3 class="mt-3">
+                                Dirección IP
+                            </h3>
+
+                            <p class="fs-5">
+                                192.0.2.1
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         DIAGRAMA DNS
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center text-info fw-bold mb-5">
+                📊 Diagrama del funcionamiento del DNS
+            </h2>
+
+
+            <div class="row g-4 align-items-center">
+
+
+                <!-- USUARIO -->
+
+                <div class="col-md-3">
+
+                    <div class="card h-100 border-info shadow-sm">
+
+                        <div class="card-body text-center p-4">
+
+                            <div class="display-3">
+                                👤
+                            </div>
+
+                            <h4>
+                                1. Usuario
+                            </h4>
+
+                            <p>
+                                Escribe el nombre de un sitio
+                                web en el navegador.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FLECHA -->
+
+                <div class="col-md-1 text-center">
+
+                    <span class="display-5 text-info">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- DNS -->
+
+                <div class="col-md-3">
+
+                    <div class="card h-100 border-info shadow-sm">
+
+                        <div class="card-body text-center p-4">
+
+                            <div class="display-3">
+                                🔎
+                            </div>
+
+                            <h4>
+                                2. DNS
+                            </h4>
+
+                            <p>
+                                Busca la dirección IP asociada
+                                al nombre de dominio.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FLECHA -->
+
+                <div class="col-md-1 text-center">
+
+                    <span class="display-5 text-info">
+                        →
+                    </span>
+
+                </div>
+
+
+                <!-- SERVIDOR -->
+
+                <div class="col-md-3">
+
+                    <div class="card h-100 border-info shadow-sm">
+
+                        <div class="card-body text-center p-4">
+
+                            <div class="display-3">
+                                🖥️
+                            </div>
+
+                            <h4>
+                                3. Servidor
+                            </h4>
+
+                            <p>
+                                El navegador puede conectarse
+                                con el servidor correspondiente.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- RESULTADO -->
+
+            <div class="text-center mt-5">
+
+                <div class="alert alert-info rounded-4">
+
+                    <strong>
+                        Resultado:
+                    </strong>
+
+                    El usuario puede acceder al sitio web
+                    sin tener que conocer directamente
+                    su dirección IP.
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         ELEMENTOS DEL DNS
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-info fw-bold mb-5">
+                🧩 Elementos principales del DNS
+            </h2>
+
+
+            <div class="row g-4">
+
+
+                <!-- DOMINIO -->
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-5">
+                                🌎
+                            </div>
+
+                            <h4 class="mt-3">
+                                Dominio
+                            </h4>
+
+                            <p>
+                                Es el nombre que identifica
+                                a un sitio web en Internet.
+                            </p>
+
+                            <span class="badge text-bg-info">
+                                Ejemplo: ejemplo.com
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- IP -->
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-5">
+                                🔢
+                            </div>
+
+                            <h4 class="mt-3">
+                                Dirección IP
+                            </h4>
+
+                            <p>
+                                Identifica la ubicación de un
+                                dispositivo o servidor en una red.
+                            </p>
+
+                            <span class="badge text-bg-secondary">
+                                Identificador
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- SERVIDOR DNS -->
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-5">
+                                🖥️
+                            </div>
+
+                            <h4 class="mt-3">
+                                Servidor DNS
+                            </h4>
+
+                            <p>
+                                Responde consultas y ayuda a
+                                encontrar la dirección IP asociada
+                                a un dominio.
+                            </p>
+
+                            <span class="badge text-bg-success">
+                                Consulta
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- REGISTRO -->
+
+                <div class="col-md-6 col-lg-3">
+
+                    <div class="card h-100 border-0 shadow-sm">
+
+                        <div class="card-body p-4">
+
+                            <div class="display-5">
+                                📋
+                            </div>
+
+                            <h4 class="mt-3">
+                                Registro DNS
+                            </h4>
+
+                            <p>
+                                Contiene información que relaciona
+                                un dominio con diferentes servicios
+                                o direcciones.
+                            </p>
+
+                            <span class="badge text-bg-warning">
+                                Información
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         TIPOS DE REGISTROS
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="text-center text-info fw-bold mb-4">
+                📚 Algunos registros DNS
+            </h2>
+
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-hover align-middle text-center bg-white shadow-sm">
+
+                    <thead class="table-info">
+
+                        <tr>
+
+                            <th>
+                                Registro
+                            </th>
+
+                            <th>
+                                Función
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                <strong>A</strong>
+                            </td>
+
+                            <td>
+                                Relaciona un dominio con una dirección IPv4.
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>AAAA</strong>
+                            </td>
+
+                            <td>
+                                Relaciona un dominio con una dirección IPv6.
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>CNAME</strong>
+                            </td>
+
+                            <td>
+                                Permite crear un alias para otro dominio.
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>MX</strong>
+                            </td>
+
+                            <td>
+                                Indica los servidores encargados
+                                del correo electrónico de un dominio.
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                <strong>TXT</strong>
+                            </td>
+
+                            <td>
+                                Permite almacenar información
+                                de texto asociada a un dominio.
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CARACTERÍSTICAS
+    ========================== -->
+
+    <section class="py-5 bg-white">
+
+        <div class="container">
+
+            <h2 class="text-center text-info fw-bold mb-5">
+                ⭐ Características principales del DNS
+            </h2>
+
+
+            <div class="row g-4">
+
+
+                <div class="col-md-4">
+
+                    <div class="p-4 bg-light rounded-4 h-100">
+
+                        <h4>
+                            ⚡ Rapidez
+                        </h4>
+
+                        <p>
+                            Permite localizar los servidores
+                            asociados con los nombres de dominio.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="p-4 bg-light rounded-4 h-100">
+
+                        <h4>
+                            🌐 Organización
+                        </h4>
+
+                        <p>
+                            Organiza los nombres de dominio
+                            dentro de una estructura jerárquica.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="p-4 bg-light rounded-4 h-100">
+
+                        <h4>
+                            🔄 Distribución
+                        </h4>
+
+                        <p>
+                            La información DNS está distribuida
+                            entre diferentes servidores.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONCLUSIÓN
+    ========================== -->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="alert alert-info rounded-4 p-4">
+
+                <h3>
+                    💡 Conclusión
+                </h3>
+
+                <p class="mb-0">
+
+                    El DNS es fundamental para el funcionamiento
+                    de Internet, ya que permite convertir los
+                    nombres de dominio que son fáciles de recordar
+                    en direcciones IP que pueden utilizar los
+                    dispositivos para localizar los servidores.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="bg-dark text-white text-center py-4">
+
+        <h4>
+            🌐 WebTech
+        </h4>
+
+        <p class="mb-0">
+            Proyecto de investigación sobre tecnologías web
+        </p>
+
+    </footer>
+
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
